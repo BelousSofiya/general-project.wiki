@@ -8,7 +8,15 @@ ua-1185-spacex-<name>-error.xml (ua-1185-spacex-api-error.xml)
 │   ├── code error: 404
 │   └── Type error: HTTP: NOT_FOUND
 ```
-
+## Is the real structure of error handler
+```structure
+├── ua-1185-spacex-api-error.xml
+├── ua-1185-spacex-common-project-api.xml
+├── ua-1185-spacex-common-project-config.xml
+├── ua-1185-spacex-common-project-impl.xml
+└── ua-1185-spacex-main-error.xml
+```
+## Table
 |---------------------------------------|----------------------------------|------------------------------|----------|----------------|
 | MuleSoft API Error Configuration File | Error handler Flow name          |Error Continue/Error Propagate|Code error|Type error      |
 |---------------------------------------|----------------------------------|------------------------------|----------|----------------|

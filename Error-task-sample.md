@@ -20,8 +20,7 @@ ua-1185-spacex-<name>-error.xml (ua-1185-spacex-api-error.xml)
     ├── ua-1185-spacex-main-Error_Handler (flow)
 ```
 ## Table
-|---------------------------------------|----------------------------------|------------------------------|----------|----------------|
+
 | MuleSoft API Error Configuration File | Error handler Flow name          |Error Continue/Error Propagate|Code error|Type error      |
 |---------------------------------------|----------------------------------|------------------------------|----------|----------------|
 | ua-1185-spacex-api-error.xml          | ua-1185-spacex-api-Error_Handler |        Error      Propagate  | 404      |HTTP: NOT_FOUND |
-|---------------------------------------|----------------------------------|------------------------------|----------|----------------|

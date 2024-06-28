@@ -11,10 +11,13 @@ ua-1185-spacex-<name>-error.xml (ua-1185-spacex-api-error.xml)
 ## Is the real structure of error handler
 ```structure
 ├── ua-1185-spacex-api-error.xml
+   ├── ua-1185-spacex-APIKit-Error_Handler (flow)
+   ├── ua-1185-spacex-api-Error_Handler  (flow)
 ├── ua-1185-spacex-common-project-api.xml
 ├── ua-1185-spacex-common-project-config.xml
 ├── ua-1185-spacex-common-project-impl.xml
 └── ua-1185-spacex-main-error.xml
+    ├── ua-1185-spacex-main-Error_Handler (flow)
 ```
 ## Table
 |---------------------------------------|----------------------------------|------------------------------|----------|----------------|

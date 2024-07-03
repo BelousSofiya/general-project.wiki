@@ -18,6 +18,9 @@
 <Http name="DATADOG" url="https://http-intake.logs.datadoghq.eu/api/v2/logs
                                   ?host=Anypoint&ddsource=Mulesoft&service=DatadogMule">
 ```
+``` sample
+ url="https://http-intake.logs.us5.datadoghq.com/api/v2/logs?host=${sys:hostName}&amp;ddsource=Mulesoft&amp;service=${sys:application.name}&amp;ddtags=env:${sys:env}">
+```
 
  - insert in url => datadoghq.eu or us1.datadoghq.com
  - source: common-project

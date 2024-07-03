@@ -13,8 +13,12 @@
         </Http>
 ```
 ### Appenders global scope, create file {*}-settings.yaml
-```<Http name="DATADOG" url="https://http-intake.logs.datadoghq.eu/api/v2/logs
-                                  ?host=Anypoint&ddsource=Mulesoft&service=DatadogMule">```
+
+```result 
+<Http name="DATADOG" url="https://http-intake.logs.datadoghq.eu/api/v2/logs
+                                  ?host=Anypoint&ddsource=Mulesoft&service=DatadogMule">
+```
+
  - insert in url => datadoghq.eu or us1.datadoghq.com
  - source: common-project
  - host: common-project ...api

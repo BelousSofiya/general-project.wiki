@@ -13,6 +13,8 @@ ua-1185-spacex-<name>-error.xml (ua-1185-spacex-api-error.xml)
 ├── ua-1185-spacex-api-error.xml
    ├── ua-1185-spacex-APIKit-Error_Handler (flow)
    ├── ua-1185-spacex-api-Error_Handler  (flow)
+├── ua-1185-spacex-db-error.xml
+   ├── ua-1185-spacex-mysql-Error_Handler (flow)
 ├── ua-1185-spacex-common-project-api.xml
 ├── ua-1185-spacex-common-project-config.xml
 ├── ua-1185-spacex-common-project-impl.xml

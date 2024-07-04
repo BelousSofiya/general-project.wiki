@@ -30,11 +30,11 @@
 
 #### in   run => configuration => arguments  add 
 ``` run configure
--M-Ddogkey=606999587bc833c63f2f403b6aa54929 -M-Ddoghost=datadoghq.eu
+-M-Ddogkey=606999587bc833c63f2f403b*****54929 -M-Ddoghost=datadoghq.eu
 ```
 #### in deploy add key/value
 ```deploy
-dogkey / 606999587bc833c63f2f403b6aa54929
+dogkey / 60699****54929
 doghost / datadoghq.eu
 ```
 

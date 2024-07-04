@@ -4,31 +4,39 @@
 
 ``` log4j2.xml
 <Appenders>
-         <Http name="DATADOG"
-              url="https://http-intake.logs.datadoghq.eu/api/v2/logs
-                     ?host=Anypoint&amp;ddsource=Mulesoft&amp;service=DatadogMule">
+        <Http name="DATADOG"
+              url="https://http-intake.logs.${sys:doghost}/api/v2/logs?host=${sys:hostName}&amp;ddsource=Api-project&amp;service=ApiMule">
              <Property name="Content-Type" value="application/json" />
-             <Property name="DD-API-KEY" value="60699**********929" />
+             <Property name="DD-API-KEY" value="${sys:dogkey}" />
              <JsonLayout compact="false" properties="true"> </JsonLayout>
         </Http>
 ```
-### Appenders global scope, create file {*}-settings.yaml
+
+### Appenders global scope
 
 ```result 
 <Http name="DATADOG" url="https://http-intake.logs.datadoghq.eu/api/v2/logs
                                   ?host=Anypoint&ddsource=Mulesoft&service=DatadogMule">
 ```
 ``` sample
- url="https://http-intake.logs.us5.datadoghq.com/api/v2/logs?
-host=${sys:hostName}&amp;ddsource=Mulesoft&amp;
-service=${sys:application.name}&amp;ddtags=env:${sys:env}">
+  url="https://http-intake.logs.${sys:doghost}/api/v2/logs?host=${sys:hostName}&amp;ddsource=Api-project&amp;service=ApiMule"
 ```
 
- - insert in url => datadoghq.eu or us1.datadoghq.com
+ - insert in url => datadoghq.eu or us1.datadoghq.com => ${sys:doghost}
  - source: common-project
- - host: common-project ...api
+ - host: common-project ...api or sys '${sys:hostName}'
  - service: Error-handler, ...api
  - DD-API-KEY: "60699**********929"
+
+#### in   run => configuration => arguments  add 
+``` run configure
+-M-Ddogkey=606999587bc833c63f2f403b6aa54929 -M-Ddoghost=datadoghq.eu
+```
+#### in deploy add key/value
+```deploy
+dogkey / 606999587bc833c63f2f403b6aa54929
+doghost / datadoghq.eu
+```
 
 ### Setup loggers
 ``` loggers

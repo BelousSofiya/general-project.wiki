@@ -7,6 +7,8 @@ ua-1185-spacex-<name>-error.xml (ua-1185-spacex-api-error.xml)
 │   ├── Error Continue / Error Propagate
 │   ├── code error: 404
 │   └── Type error: HTTP: NOT_FOUND
+├── Error description: Error was received during creation process for new Launch
+│   └── Source error: Launch externalId: '12412424'
 ```
 ## Is the real structure of error handler
 ```structure
@@ -23,6 +25,6 @@ ua-1185-spacex-<name>-error.xml (ua-1185-spacex-api-error.xml)
 ```
 ## Table
 
-| MuleSoft API Error Configuration File | Error handler Flow name          |Error Continue/Error Propagate|Code error|Type error      |
-|---------------------------------------|----------------------------------|------------------------------|----------|----------------|
+| MuleSoft API Error Configuration File | Error handler Flow name          |Error Continue/Error Propagate|Code error|Type error      |description|source|
+|---------------------------------------|----------------------------------|------------------------------|----------|----------------|----------|----------------|
 | ua-1185-spacex-api-error.xml          | ua-1185-spacex-api-Error_Handler |        Error      Propagate  | 404      |HTTP: NOT_FOUND |

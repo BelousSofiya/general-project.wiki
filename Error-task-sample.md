@@ -28,3 +28,23 @@ ua-1185-spacex-<name>-error.xml (ua-1185-spacex-api-error.xml)
 | MuleSoft API Error Configuration File | Error handler Flow name          |Error Continue/Error Propagate|Code error|Type error      |description|source|
 |---------------------------------------|----------------------------------|------------------------------|----------|----------------|----------|----------------|
 | ua-1185-spacex-api-error.xml          | ua-1185-spacex-api-Error_Handler |        Error      Propagate  | 404      |HTTP: NOT_FOUND |
+# Global to custom used var ERROR_MESSAGE =>  ua-1185-spacex-common-project-impl.xml
+## Var Name
+``` global var name 
+ERROR_MESSAGE
+```
+## Var Structure
+```var structure
+%dw 2.0
+output application/json
+---
+{
+	"logType":"Error: ",
+	"code": 503,
+	"message": "Service Unavailable",
+	"errorType": "DB:CONNECTIVITY",
+	"dateTime": now(),
+	"description": "Test description",
+	"source": "Test source: 123456"
+}
+```

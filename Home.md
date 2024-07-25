@@ -1,3 +1,4 @@
 Welcome to the general-project wiki!
-Our first project schema
-![image](https://github.com/BelousSofiya/general-project/assets/122864020/77bd8319-295a-4add-ab48-4076d14540e5)
+Our project schema
+![image](https://github.com/user-attachments/assets/22d41d39-1067-425b-a990-22d6fe9a4a6a)
+
